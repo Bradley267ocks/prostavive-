@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProstaVive - Premium Prostate Health Formula</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #0a2540;
+            --accent-green: #2e8b57;
+            --light-green: #e8f5e9;
+            --light-blue: #f0f7ff;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --text-white: #ffffff;
+            --border-radius: 8px;
+            --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: white;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: 1.6rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title p {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: white;
+            font-weight: 600;
+            padding: 16px 32px;
+            border-radius: var(--border-radius);
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background-color: #26734a;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(46, 139, 87, 0.2);
+        }
+
+        .btn-large {
+            padding: 18px 40px;
+            font-size: 1.1rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #ff6b6b;
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-left: 10px;
+            text-transform: uppercase;
+        }
+
+        /* Header & Navigation */
+        header {
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        .logo span {
+            color: var(--accent-green);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-green);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 150px;
+            background: linear-gradient(to bottom, white 0%, var(--light-blue) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: var(--text-light);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 2.5rem;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .benefit-item i {
+            color: var(--accent-green);
+            font-size: 1.2rem;
+        }
+
+        .hero-image {
+            position: relative;
+            text-align: center;
+        }
+
+        .product-image {
+            max-width: 100%;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+
+        /* Sticky CTA */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            padding: 15px 0;
+            box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+            z-index: 999;
+            display: none;
+        }
+
+        .sticky-cta .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .sticky-cta-text h4 {
+            margin-bottom: 0;
+        }
+
+        /* Social Proof */
+        .social-proof {
+            background-color: var(--light-blue);
+        }
+
+        .social-proof-text {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: var(--primary-blue);
+            font-weight: 600;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 2rem;
+        }
+
+        .trust-badge {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .trust-badge i {
+            font-size: 2rem;
+            color: var(--accent-green);
+        }
+
+        .testimonial-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .testimonial {
+            background-color: white;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            max-width: 300px;
+            position: relative;
+        }
+
+        .testimonial:before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--light-green);
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            font-family: serif;
+        }
+
+        /* How It Works */
+        .how-it-works-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .how-it-works-image {
+            text-align: center;
+        }
+
+        .science-explanation {
+            background-color: var(--light-blue);
+            padding: 25px;
+            border-radius: var(--border-radius);
+            margin-top: 2rem;
+            border-left: 4px solid var(--accent-green);
+        }
+
+        /* Ingredients */
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 3rem;
+        }
+
+        .ingredient-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .ingredient-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .ingredient-icon {
+            font-size: 2.5rem;
+            color: var(--accent-green);
+            margin-bottom: 1rem;
+        }
+
+        .ingredient-name {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Minerals */
+        .minerals-section {
+            background-color: var(--light-blue);
+        }
+
+        .minerals-blend {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 3rem;
+        }
+
+        .mineral-item {
+            text-align: center;
+            max-width: 200px;
+        }
+
+        .mineral-icon {
+            width: 80px;
+            height: 80px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2rem;
+            color: var(--accent-green);
+            box-shadow: var(--box-shadow);
+        }
+
+        /* Benefits */
+        .benefits-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .benefit-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            border-top: 4px solid var(--accent-green);
+        }
+
+        .benefit-box ul {
+            list-style-type: none;
+        }
+
+        .benefit-box li {
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .benefit-box li:before {
+            content: "✓";
+            color: var(--accent-green);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Pricing */
+        .pricing-section {
+            background-color: var(--light-blue);
+        }
+
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 3rem;
+        }
+
+        .pricing-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--box-shadow);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .pricing-card.popular {
+            border: 2px solid var(--accent-green);
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--accent-green);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+            margin: 1rem 0;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: var(--text-light);
+            font-weight: normal;
+        }
+
+        .savings {
+            color: var(--accent-green);
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        /* FAQ */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 15px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .faq-question {
+            background-color: white;
+            padding: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question i {
+            transition: var(--transition);
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            background-color: white;
+        }
+
+        .faq-answer.active {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+
+        /* Guarantee */
+        .guarantee-section {
+            background-color: var(--light-green);
+            text-align: center;
+        }
+
+        .guarantee-badge {
+            display: inline-block;
+            background-color: white;
+            padding: 20px;
+            border-radius: 50%;
+            margin-bottom: 2rem;
+            box-shadow: var(--box-shadow);
+        }
+
+        .guarantee-badge i {
+            font-size: 3rem;
+            color: var(--accent-green);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-column ul {
+            list-style-type: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a {
+            color: #cccccc;
+            transition: var(--transition);
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .disclaimer {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #cccccc;
+            line-height: 1.5;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.4rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-container, .how-it-works-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .sticky-cta .container {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .testimonial-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .pricing-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            section {
+                padding: 60px 0;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.7rem;
+            }
+            
+            .btn {
+                padding: 14px 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Prosta<span>Vive</span></div>
+            <nav class="nav-links">
+                <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">How It Works</a>
+                <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">Ingredients</a>
+                <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">Benefits</a>
+                <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">Pricing</a>
+                <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">Guarantee</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>ProstaVive: The Most Potent, Fast-Acting Formula for Prostate Health & Strong Flow</h1>
+                <p class="hero-subtitle">A scientifically-formulated blend designed to support prostate health, improve urine flow, enhance vitality, and promote deep, satisfying sleep.</p>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Healthy prostate support</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Strong urine flow</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Active sex life</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Deep, satisfying sleep</span>
+                    </div>
+                </div>
+                
+                <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net" class="btn btn-large">Claim Your Discount Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="3-btl.webp" alt="ProstaVive Prostate Health Formula" class="product-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky CTA -->
+    <div class="sticky-cta" id="stickyCta">
+        <div class="container">
+            <div class="sticky-cta-text">
+                <h4>Limited Time Offer: Save up to 50% on ProstaVive</h4>
+            </div>
+            <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net" class="btn">Get Your Discount Now</a>
+        </div>
+    </div>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <p class="social-proof-text">Thousands of men of all ages are supporting healthy, youthful prostates with ProstaVive...</p>
+            
+            <div class="trust-badges">
+                <div class="trust-badge">
+                    <i class="fas fa-leaf"></i>
+                    <span>All-Natural Formula</span>
+                </div>
+                <div class="trust-badge">
+                    <i class="fas fa-flask"></i>
+                    <span>Scientifically Backed</span>
+                </div>
+                <div class="trust-badge">
+                    <i class="fas fa-shipping-fast"></i>
+                    <span>Free US Shipping</span>
+                </div>
+                <div class="trust-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>180-Day Guarantee</span>
+                </div>
+            </div>
+            
+            <div class="testimonial-container">
+                <div class="testimonial">
+                    <p>"After just a few weeks, I noticed a significant improvement in my flow and energy levels. I feel like I have my youthful vitality back!"</p>
+                </div>
+                <div class="testimonial">
+                    <p>"No more getting up multiple times at night. I'm sleeping through the night and waking up refreshed. This has been life-changing."</p>
+                </div>
+                <div class="testimonial">
+                    <p>"I was skeptical at first, but ProstaVive has made a noticeable difference in my prostate comfort and overall wellbeing."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>How ProstaVive Works</h2>
+                <p>Our formula targets prostate health through multiple scientifically-researched mechanisms</p>
+            </div>
+            
+            <div class="how-it-works-container">
+                <div>
+                    <h3>The Nitric Oxide Connection</h3>
+                    <p>ProstaVive's formula is designed to support healthy nitric oxide production, which plays a crucial role in blood flow and circulation throughout the body, including the prostate area.</p>
+                    
+                    <p>By promoting optimal blood flow, ProstaVive helps deliver essential nutrients and oxygen to prostate cells while supporting the removal of waste products.</p>
+                    
+                    <div class="science-explanation">
+                        <p><strong>Based on recent scientific research:</strong> A 2023 Japanese study examined the relationship between circulation factors and prostate comfort, highlighting the importance of maintaining healthy blood flow for overall prostate wellness.</p>
+                    </div>
+                </div>
+                <div class="how-it-works-image">
+                    <img src="Opera Snapshot_2025-12-18_220739_prostavive.org.png" alt="Scientific research on prostate health" style="max-width: 100%; border-radius: var(--border-radius);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients -->
+    <section id="ingredients" style="background-color: var(--light-blue);">
+        <div class="container">
+            <div class="section-title">
+                <h2>ProstaVive's Powerful Ingredients</h2>
+                <p>Each component is carefully selected for its unique contribution to prostate and men's health</p>
+            </div>
+            
+            <div class="ingredients-grid">
+                <!-- Ingredient 1 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 class="ingredient-name">Boron</h3>
+                    <p>Trace mineral that supports healthy hormone levels and prostate function. Helps maintain optimal testosterone metabolism.</p>
+                </div>
+                
+                <!-- Ingredient 2 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3 class="ingredient-name">Tongkat Ali</h3>
+                    <p>Traditional Malaysian herb known for supporting male vitality, energy levels, and healthy testosterone balance.</p>
+                </div>
+                
+                <!-- Ingredient 3 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 class="ingredient-name">Ashwagandha</h3>
+                    <p>Adaptogenic herb that helps the body manage stress, supports energy levels, and promotes overall wellbeing.</p>
+                </div>
+                
+                <!-- Ingredient 4 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                    <h3 class="ingredient-name">Fenugreek</h3>
+                    <p>Traditional herb that supports healthy libido, energy production, and blood sugar balance already within normal range.</p>
+                </div>
+                
+                <!-- Ingredient 5 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-root-alt"></i>
+                    </div>
+                    <h3 class="ingredient-name">Panax Ginseng</h3>
+                    <p>Renowned for supporting energy, stamina, mental clarity, and healthy circulation throughout the body.</p>
+                </div>
+                
+                <!-- Ingredient 6 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3 class="ingredient-name">Maca Root</h3>
+                    <p>Peruvian superfood known to support endurance, libido, and hormonal balance in men of all ages.</p>
+                </div>
+                
+                <!-- Ingredient 7 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="ingredient-name">Artichoke Extract</h3>
+                    <p>Rich in antioxidants that support liver health and detoxification processes, helping maintain hormonal balance.</p>
+                </div>
+                
+                <!-- Ingredient 8 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <i class="fas fa-herbal"></i>
+                    </div>
+                    <h3 class="ingredient-name">Nettle Root</h3>
+                    <p>Supports prostate health by helping maintain healthy hormone metabolism and urinary flow.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minerals Blend -->
+    <section class="minerals-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Essential Minerals for Men's Wellness</h2>
+                <p>ProstaVive includes key minerals that support overall male health and vitality</p>
+            </div>
+            
+            <div class="minerals-blend">
+                <div class="mineral-item">
+                    <div class="mineral-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Zinc</h3>
+                    <p>Essential for prostate health, immune function, and testosterone metabolism. Supports healthy cellular activity throughout the body.</p>
+                </div>
+                
+                <div class="mineral-item">
+                    <div class="mineral-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3>Magnesium</h3>
+                    <p>Supports muscle relaxation, deep sleep, and energy production. Helps maintain healthy blood pressure already within normal range.</p>
+                </div>
+                
+                <div class="mineral-item">
+                    <div class="mineral-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Vitamin D</h3>
+                    <p>Supports immune health, mood balance, and hormonal function. Many men are deficient in this essential vitamin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits">
+        <div class="container">
+            <div class="section-title">
+                <h2>ProstaVive Benefits</h2>
+                <p>Experience comprehensive support for prostate health and overall male vitality</p>
+            </div>
+            
+            <div class="benefits-container">
+                <div class="benefit-box">
+                    <h3>Prostate & Urinary Health</h3>
+                    <ul>
+                        <li>Supports healthy prostate size and function</li>
+                        <li>Promotes strong, uninterrupted urine flow</li>
+                        <li>Helps reduce nighttime bathroom trips</li>
+                        <li>Supports complete bladder emptying</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-box">
+                    <h3>Vitality & Performance</h3>
+                    <ul>
+                        <li>Boosts natural energy and stamina</li>
+                        <li>Supports healthy sex drive and performance</li>
+                        <li>Promotes healthy circulation throughout the body</li>
+                        <li>Supports hormonal balance already within normal range</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-box">
+                    <h3>Overall Wellness</h3>
+                    <ul>
+                        <li>Promotes deep, restorative sleep</li>
+                        <li>Supports healthy stress response</li>
+                        <li>Provides antioxidant protection</li>
+                        <li>Supports immune function</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Choose Your ProstaVive Package</h2>
+                <p>Select the package that best fits your health goals. Bulk orders save you more!</p>
+            </div>
+            
+            <div class="pricing-cards">
+                <!-- Package 1 -->
+                <div class="pricing-card">
+                    <h3>1 Bottle</h3>
+                    <p>30 Day Supply</p>
+                    <div class="price">$79<span>/bottle</span></div>
+                    <p class="savings">One-time purchase</p>
+                    <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net" class="btn">buy now</a>
+                </div>
+                
+                <!-- Package 2 -->
+                <div class="pricing-card">
+                    <h3>3 Bottles</h3>
+                    <p>90 Day Supply</p>
+                    <div class="price">$59<span>/bottle</span></div>
+                    <p class="savings">Save $60 • Free US Shipping</p>
+                    <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net" class="btn">buy now</a>
+                </div>
+                
+                <!-- Package 3 -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>6 Bottles</h3>
+                    <p>180 Day Supply</p>
+                    <div class="price">$39<span>/bottle</span></div>
+                    <p class="savings">Save $240 • Free US Shipping + Free Bonus</p>
+                    <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net" class="btn">buy now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common questions about ProstaVive</p>
+            </div>
+            
+            <div class="faq-container">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is ProstaVive?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>ProstaVive is an all-natural dietary supplement formulated with scientifically-researched ingredients to support prostate health, healthy urine flow, male vitality, and overall wellness. It combines herbs, vitamins, and minerals specifically selected for their benefits to men's health.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do I take ProstaVive?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Take two capsules daily with a meal and a full glass of water. For best results, take consistently as part of your daily routine. We recommend taking ProstaVive for at least 90 days to experience the full benefits.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>When will I see results?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Many men report noticing initial benefits within 2-3 weeks, with more significant improvements occurring after 4-8 weeks of consistent use. Individual results may vary based on factors like age, lifestyle, and overall health status.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Are there any side effects?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>ProstaVive is made with all-natural ingredients and is generally well-tolerated. However, as with any supplement, some individuals may experience mild digestive discomfort when first starting. If you have any pre-existing medical conditions or are taking medications, consult with your healthcare provider before use.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is your money-back guarantee?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a 180-day money-back guarantee. If you're not completely satisfied with your results, simply contact our customer support team within 180 days of purchase for a full refund (less shipping). No questions asked.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long does shipping take?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We ship orders within 24 hours on business days. US orders typically arrive within 5-7 business days via free standard shipping. International shipping is available to select countries and takes 10-21 business days. You'll receive a tracking number once your order ships.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee -->
+    <section id="guarantee" class="guarantee-section">
+        <div class="container">
+            <div class="guarantee-badge">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h2>180-Day Money-Back Guarantee</h2>
+            <p style="max-width: 700px; margin: 0 auto 2rem;">We're so confident you'll love ProstaVive that we offer a full 180-day money-back guarantee. Try it risk-free for six months. If you're not completely satisfied with your results, simply contact us for a full refund.</p>
+            <a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net" class="btn btn-large">Get ProstaVive Risk-Free</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>ProstaVive</h4>
+                    <p style="color: #cccccc; margin-bottom: 1rem;">Premium prostate health formula for men seeking vitality, strong flow, and overall wellness.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">How It Works</a></li>
+                        <li><a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">Ingredients</a></li>
+                        <li><a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">Benefits</a></li>
+                        <li><a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">Pricing</a></li>
+                        <li><a href="https://75d80-qdu-t94ka9uly4964nfe.hop.clickbank.net">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#shipping">Shipping Policy</a></li>
+                        <li><a href="#refund">Refund Policy</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li style="color: #cccccc;">Email: support@provavive.com</li>
+                        <li style="color: #cccccc;">Phone: 1-800-PROSTATE</li>
+                        <li style="color: #cccccc;">Hours: Mon-Fri 9am-5pm EST</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="disclaimer">
+                <p><strong>FDA Disclaimer:</strong> These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. The information provided on this site is for informational purposes only and is not intended as a substitute for advice from your physician or other healthcare professional. You should not use the information on this site for diagnosis or treatment of any health problem or for prescription of any medication or other treatment. You should consult with a healthcare professional before starting any diet, exercise, or supplementation program, before taking any medication, or if you have or suspect you might have a health problem.</p>
+                
+                <p style="margin-top: 15px;"><strong>ClickBank Disclaimer:</strong> ProstaVive is sold through ClickBank, a retailer of products on the Internet. ClickBank is a registered trademark of Keynetics Inc., a Delaware corporation. ProstaVive is not affiliated with, nor endorsed by, Keynetics Inc. ClickBank's role as retailer does not constitute an endorsement, approval, or review of this product or any claim, statement, or opinion used in promotion of this product. Individual results may vary. These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+                
+                <p style="margin-top: 15px;">© 2023 ProstaVive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        });
+        
+        // FAQ accordion functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('i');
+                
+                // Toggle active class on answer
+                answer.classList.toggle('active');
+                
+                // Rotate icon
+                if (answer.classList.contains('active')) {
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    icon.style.transform = 'rotate(0deg)';
+                }
+                
+                // Close other open FAQs
+                document.querySelectorAll('.faq-answer').forEach(otherAnswer => {
+                    if (otherAnswer !== answer && otherAnswer.classList.contains('active')) {
+                        otherAnswer.classList.remove('active');
+                        otherAnswer.previousElementSibling.querySelector('i').style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+        });
+        
+        // Sticky CTA visibility
+        window.addEventListener('scroll', function() {
+            const stickyCta = document.getElementById('stickyCta');
+            const heroSection = document.getElementById('hero');
+            const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+            
+            if (window.scrollY > heroBottom - 100) {
+                stickyCta.style.display = 'block';
+            } else {
+                stickyCta.style.display = 'none';
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const navLinks = document.querySelector('.nav-links');
+                    if (window.innerWidth <= 768 && navLinks.style.display === 'flex') {
+                        navLinks.style.display = 'none';
+                    }
+                }
+            });
+        });
+        
+        // Add scroll animations
+        window.addEventListener('scroll', function() {
+            const elements = document.querySelectorAll('.ingredient-card, .pricing-card, .benefit-box');
+            
+            elements.forEach(element => {
+                const position = element.getBoundingClientRect();
+                
+                // If element is in viewport
+                if (position.top < window.innerHeight - 100) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        });
+        
+        // Initialize elements with hidden state for animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.ingredient-card, .pricing-card, .benefit-box');
+            elements.forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(20px)';
+                element.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+            
+            // Trigger initial animation
+            setTimeout(() => {
+                window.dispatchEvent(new Event('scroll'));
+            }, 100);
+        });
+    </script>
+</body>
+</html>
