@@ -229,6 +229,89 @@
             box-shadow: var(--box-shadow);
         }
 
+        /* Opt-in Form Section */
+        .optin-section {
+            background-color: var(--light-green);
+            padding: 60px 0;
+        }
+
+        .optin-container {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+            background-color: white;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+
+        .optin-title {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+
+        .optin-subtitle {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .optin-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form-group {
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-green);
+            box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.1);
+        }
+
+        .form-note {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: 10px;
+        }
+
+        .optin-btn {
+            width: 100%;
+            background-color: var(--primary-blue);
+            color: white;
+            font-weight: 600;
+            padding: 16px;
+            border-radius: var(--border-radius);
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+
+        .optin-btn:hover {
+            background-color: #1a365d;
+            transform: translateY(-2px);
+        }
+
         /* Sticky CTA */
         .sticky-cta {
             position: fixed;
@@ -639,6 +722,10 @@
             .pricing-cards {
                 grid-template-columns: 1fr;
             }
+            
+            .optin-container {
+                padding: 30px 20px;
+            }
         }
 
         @media (max-width: 576px) {
@@ -709,6 +796,49 @@
             <div class="hero-image">
                 <img src="3-btl.webp" alt="ProstaVive Prostate Health Formula" class="product-image">
             </div>
+        </div>
+    </section>
+
+    <!-- Opt-in Form Section -->
+    <section class="optin-section">
+        <div class="container optin-container">
+            <h2 class="optin-title">Get Exclusive Prostate Health Tips</h2>
+            <p class="optin-subtitle">Sign up for our newsletter and receive expert advice on maintaining prostate health, plus special offers on ProstaVive.</p>
+            
+            <form action="https://formspree.io/f/xdkwrdrr" method="POST" class="optin-form" id="optin-form">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" class="form-control" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" class="form-control" required placeholder="Enter your email address">
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">Age Range (Optional)</label>
+                    <select id="age" name="age" class="form-control">
+                        <option value="">Select your age range</option>
+                        <option value="under-40">Under 40</option>
+                        <option value="40-50">40-50</option>
+                        <option value="51-60">51-60</option>
+                        <option value="61-70">61-70</option>
+                        <option value="over-70">Over 70</option>
+                    </select>
+                </div>
+                
+                <div class="form-note">
+                    <input type="checkbox" id="privacy" name="privacy" required>
+                    <label for="privacy">I agree to receive emails about prostate health tips and special offers. I can unsubscribe at any time. *</label>
+                </div>
+                
+                <button type="submit" class="optin-btn">Get Free Tips & Special Offers</button>
+            </form>
+            
+            <p class="form-note" style="margin-top: 20px; text-align: center; font-size: 0.8rem;">
+                We respect your privacy. Your information is safe and will never be shared.
+            </p>
         </div>
     </section>
 
@@ -1214,6 +1344,30 @@
             });
         });
         
+        // Form submission handling
+        document.getElementById('optin-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple form validation
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const privacy = document.getElementById('privacy').checked;
+            
+            if (!name || !email || !privacy) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // If validation passes, submit the form
+            this.submit();
+            
+            // Show thank you message
+            setTimeout(() => {
+                alert('Thank you for subscribing! You will receive prostate health tips and special offers shortly.');
+                document.getElementById('optin-form').reset();
+            }, 500);
+        });
+        
         // Initialize elements with hidden state for animation
         document.addEventListener('DOMContentLoaded', function() {
             const elements = document.querySelectorAll('.ingredient-card, .pricing-card, .benefit-box');
@@ -1230,5 +1384,4 @@
         });
     </script>
 </body>
-
 </html>
